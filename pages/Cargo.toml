@@ -1,0 +1,9 @@
+[package]
+name = "pages"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dioxus = { workspace = true, features = ["router"] }
+components = { path = "../components" }
+wasm-bindgen = "0.2"
